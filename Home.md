@@ -31,8 +31,12 @@ A brief overview of each script available can be found below, as well as link to
  - **MSP Backups** : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/10) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm)
      - Update MSP Backup service logon, restricts LSV permissions
-   - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
+   - [MSP_Archive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Archive.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/23) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
+     - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
+   - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/19) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
      - Allows for backend modification of MSP Backup 'config.ini' configuration file
+   - [MSP_Filter](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/MSP_Filter.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/21) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Filter)
+     - Allows for automated backend modification of MSP Backup Files & Folders inclusions and exclusions
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs)
      - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
    - [MSP_PostBackup](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/msp_postbackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Pre---Post-MSP-Backup-Scripts)
@@ -43,15 +47,14 @@ A brief overview of each script available can be found below, as well as link to
      - MSP Backups exclude "Online" directory and include "Offline" directory
    - [MSP_Rotate](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Rotate.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/9) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Rotate)
      - Archives and rotates MSP Backup Debug Log and LSV Destination storage
-   - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/1)
+   - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/1) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_SSHeal)
      - Self-Healing script to automate recovery of MSP Backup System State backups
-   - [MSP_Sync](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Sync.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/15)
+   - [MSP_Sync](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Sync.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/15) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Sync)
      - Designed to automate full Files & Folders Restore utilizing MSP Backup ClientTool CMD Utility
      - Planned for on-demand or recurring task execution
    - [MSP_Update](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Update.vbs)
      - Forces device to download and install latest MSP Backup Manager Client.
-   - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
-     - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
+
 
  - **MISC** : 
    - [AcctClean](https://github.com/CW-Khristos/scripts/blob/dev/AcctClean.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/16) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/AcctClean)
